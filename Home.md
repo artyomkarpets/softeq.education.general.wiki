@@ -21,3 +21,6 @@ API
 2. Private synchronous internal API - gRPC
 3. Private asynchronous internal API - RabbitMQ/Apache Kafka
 
+Environment
+Docker, docker-compose, NET 6.
+
