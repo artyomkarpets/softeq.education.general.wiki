@@ -15,6 +15,8 @@ Microservices architecture
 
 8. Reporting service
 
+9. UserTasksService
+
 API
 
 1. Public outer API - REST
@@ -23,4 +25,17 @@ API
 
 Environment
 Docker, docker-compose, NET 6.
+
+Need to use:
+MediatrR
+FluentValidatuin
+AutoMapper
+Polly
+Redis
+Serilog/NLog
+
+
+Test:
+
+
 
